@@ -17,7 +17,7 @@ html body{
 .d-none{
     display: none;
 }
-.align-item-center{
+.align-items-center{
     align-items: center;
 }
 .justify-content-between{
@@ -29,6 +29,7 @@ html body{
 .row{
     display: flex;
     flex-wrap: wrap;
+    row-gap: 10px;
 }
 .col-12{
     width: 100%;
@@ -42,9 +43,7 @@ html body{
 .col-3{
     width: 25%;
 }
-section{
-    padding: 150px 0;
-}
+
 ul li{
     list-style: none;
 }
@@ -56,6 +55,9 @@ a{
 img{
     width: 100%;
     display: block;
+}
+section{
+    margin: 50px;
 }
 
 /* header section start */
@@ -202,6 +204,7 @@ header .menu:hover nav ul{
 /* hero section start */
 .hero{
     height: 600px;
+    margin: 0;
     background: #f8f9fa;
     position: relative;
 }
@@ -264,8 +267,7 @@ header .menu:hover nav ul{
 .portfolio{
     position: relative;
 }
-.portfolio ul li ,
-.portfolio img{
+.portfolio ul li{
     padding: 8px 10px;
     transition: all 0.3s ease;
 }
@@ -273,12 +275,6 @@ header .menu:hover nav ul{
     position: relative;
     margin: 5px;
     overflow: hidden;
-}
-.portfolio img{
-    margin: 10px 20px;
-}
-.portfolio img:hover{
-    scale: 1.025;
 }
 .portfolio nav ul li a::after{
     content: '';
@@ -354,6 +350,10 @@ header .menu:hover nav ul{
 /* about section start */    
 .about span{
     color: #777;
+    padding: 0 10px;
+}
+.about .col-12{
+    margin-top: 2rem;
 }
 .about h4{
     font-size: 24px;
@@ -387,8 +387,7 @@ header .menu:hover nav ul{
     margin: 5px;
     width: 25%;
 }
-.about .col-4 span{
-    padding: 0 10px;
+.about span{
 }
 /* about section end */
 
@@ -510,12 +509,11 @@ header .menu:hover nav ul{
 /* footer-bottom section start */
 .footer-bottom{
     width: 100%;
-    height: 150px;
-}
-.footer-bottom{
     background-color: #EFF1F4;
 }
 .footer-bottom p{
+    padding: 10px 0;
     color: #484848;
+    text-align: center;
 }
 /* footer-bottom section end */
